@@ -40,14 +40,6 @@
     "teamLogo": "https://static.lolesports.com/teams/Logo-LOUD-Esports_Original.png"
   },
   {
-    "id": "110434822594728434",
-    "name": "Curse",
-    "role": "jungle",
-    "image": "https://static.lolesports.com/players/1785139911386_LOS_Curse-1copy.png",
-    "team": "LOS",
-    "teamLogo": "https://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png"
-  },
-  {
     "id": "107492099069012459",
     "name": "Zest",
     "role": "top",
@@ -80,6 +72,14 @@
     "teamLogo": "https://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png"
   },
   {
+    "id": "110434822594728434",
+    "name": "Curse",
+    "role": "jungle",
+    "image": "https://static.lolesports.com/players/1785139911386_LOS_Curse-1copy.png",
+    "team": "LOS",
+    "teamLogo": "https://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png"
+  },
+  {
     "id": "105397234464043531",
     "name": "Disamis",
     "role": "jungle",
@@ -104,6 +104,14 @@
     "teamLogo": "https://static.lolesports.com/teams/1670542079678_vks.png"
   },
   {
+    "id": "104266800049354578",
+    "name": "Mireu",
+    "role": "mid",
+    "image": "https://static.lolesports.com/players/1754037358233_mireu.png",
+    "team": "Vivo Keyd Stars",
+    "teamLogo": "https://static.lolesports.com/teams/1670542079678_vks.png"
+  },
+  {
     "id": "112462312538183833",
     "name": "sarolu",
     "role": "jungle",
@@ -116,14 +124,6 @@
     "name": "scamber",
     "role": "support",
     "image": "https://static.lolesports.com/players/1754037601928_scamber.png",
-    "team": "Vivo Keyd Stars",
-    "teamLogo": "https://static.lolesports.com/teams/1670542079678_vks.png"
-  },
-  {
-    "id": "104266800049354578",
-    "name": "Mireu",
-    "role": "mid",
-    "image": "https://static.lolesports.com/players/1754037358233_mireu.png",
     "team": "Vivo Keyd Stars",
     "teamLogo": "https://static.lolesports.com/teams/1670542079678_vks.png"
   },
@@ -176,14 +176,6 @@
     "teamLogo": "https://static.lolesports.com/teams/FURIA---black.png"
   },
   {
-    "id": "107559338252333149",
-    "name": "Fuuu",
-    "role": "mid",
-    "image": "https://static.lolesports.com/players/1785142378404_RED_Fuuu-1copy.png",
-    "team": "RED Kalunga",
-    "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
-  },
-  {
     "id": "111734845200890741",
     "name": "zynts",
     "role": "top",
@@ -196,6 +188,14 @@
     "name": "STEPZ",
     "role": "jungle",
     "image": "https://static.lolesports.com/players/1785142383650_RED_Stepz-1copy.png",
+    "team": "RED Kalunga",
+    "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
+  },
+  {
+    "id": "107559338252333149",
+    "name": "Fuuu",
+    "role": "mid",
+    "image": "https://static.lolesports.com/players/1785142378404_RED_Fuuu-1copy.png",
     "team": "RED Kalunga",
     "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
   },
