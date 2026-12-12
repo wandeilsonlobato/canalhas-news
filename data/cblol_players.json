@@ -88,14 +88,6 @@
     "teamLogo": "https://static.lolesports.com/teams/1796663881885_elmo-keyd1.png"
   },
   {
-    "id": "104266800049354578",
-    "name": "Mireu",
-    "role": "mid",
-    "image": "https://static.lolesports.com/players/1754037358233_mireu.png",
-    "team": "Keyd Stars",
-    "teamLogo": "https://static.lolesports.com/teams/1796663881885_elmo-keyd1.png"
-  },
-  {
     "id": "112462312538183833",
     "name": "sarolu",
     "role": "jungle",
@@ -108,6 +100,14 @@
     "name": "scamber",
     "role": "support",
     "image": "https://static.lolesports.com/players/1754037601928_scamber.png",
+    "team": "Keyd Stars",
+    "teamLogo": "https://static.lolesports.com/teams/1796663881885_elmo-keyd1.png"
+  },
+  {
+    "id": "104266800049354578",
+    "name": "Mireu",
+    "role": "mid",
+    "image": "https://static.lolesports.com/players/1754037358233_mireu.png",
     "team": "Keyd Stars",
     "teamLogo": "https://static.lolesports.com/teams/1796663881885_elmo-keyd1.png"
   },
@@ -176,14 +176,6 @@
     "teamLogo": "https://static.lolesports.com/teams/FURIA---black.png"
   },
   {
-    "id": "103743617977630492",
-    "name": "Aegis",
-    "role": "jungle",
-    "image": "https://static.lolesports.com/players/1737725725326_image634.png",
-    "team": "RED Kalunga",
-    "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
-  },
-  {
     "id": "111734845200890741",
     "name": "zynts",
     "role": "top",
@@ -224,6 +216,14 @@
     "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
   },
   {
+    "id": "103743617977630492",
+    "name": "Aegis",
+    "role": "jungle",
+    "image": "https://static.lolesports.com/players/1737725725326_image634.png",
+    "team": "RED Kalunga",
+    "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
+  },
+  {
     "id": "105320670306436651",
     "name": "Hena",
     "role": "bottom",
@@ -256,18 +256,18 @@
     "teamLogo": "https://static.lolesports.com/teams/1674657011011_pain_logo_white.png"
   },
   {
-    "id": "111734539296970340",
-    "name": "Namiru",
-    "role": "mid",
-    "image": "https://static.lolesports.com/players/1717432498685_Namiru.png",
-    "team": "paiN Gaming",
-    "teamLogo": "https://static.lolesports.com/teams/1674657011011_pain_logo_white.png"
-  },
-  {
     "id": "105541438961192885",
     "name": "Samkz",
     "role": "jungle",
     "image": "https://static.lolesports.com/players/1774567150246_samkz.png",
+    "team": "paiN Gaming",
+    "teamLogo": "https://static.lolesports.com/teams/1674657011011_pain_logo_white.png"
+  },
+  {
+    "id": "111734539296970340",
+    "name": "Namiru",
+    "role": "mid",
+    "image": "https://static.lolesports.com/players/1717432498685_Namiru.png",
     "team": "paiN Gaming",
     "teamLogo": "https://static.lolesports.com/teams/1674657011011_pain_logo_white.png"
   },
