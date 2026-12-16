@@ -112,18 +112,18 @@
     "teamLogo": "https://static.lolesports.com/teams/1796663881885_elmo-keyd1.png"
   },
   {
-    "id": "105397234464043531",
-    "name": "Disamis",
-    "role": "jungle",
-    "image": "https://static.lolesports.com/players/1754037442082_disamis.png",
-    "team": "Keyd Stars",
-    "teamLogo": "https://static.lolesports.com/teams/1796663881885_elmo-keyd1.png"
-  },
-  {
     "id": "103889905542957250",
     "name": "Jeskla",
     "role": "bottom",
     "image": "https://static.lolesports.com/players/1785142357541_VKS_Jeskla-1copy.png",
+    "team": "Keyd Stars",
+    "teamLogo": "https://static.lolesports.com/teams/1796663881885_elmo-keyd1.png"
+  },
+  {
+    "id": "105397234464043531",
+    "name": "Disamis",
+    "role": "jungle",
+    "image": "https://static.lolesports.com/players/1754037442082_disamis.png",
     "team": "Keyd Stars",
     "teamLogo": "https://static.lolesports.com/teams/1796663881885_elmo-keyd1.png"
   },
@@ -176,10 +176,18 @@
     "teamLogo": "https://static.lolesports.com/teams/FURIA---black.png"
   },
   {
-    "id": "107559338252333149",
-    "name": "Fuuu",
-    "role": "mid",
-    "image": "https://static.lolesports.com/players/1785142378404_RED_Fuuu-1copy.png",
+    "id": "109518716685978765",
+    "name": "Manel",
+    "role": "support",
+    "image": "https://static.lolesports.com/players/1717430231339_Manel.png",
+    "team": "RED Kalunga",
+    "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
+  },
+  {
+    "id": "108395451349202875",
+    "name": "Morttheus",
+    "role": "bottom",
+    "image": "https://static.lolesports.com/players/1785142373432_RED_Morttheus-1copy.png",
     "team": "RED Kalunga",
     "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
   },
@@ -200,18 +208,10 @@
     "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
   },
   {
-    "id": "109518716685978765",
-    "name": "Manel",
-    "role": "support",
-    "image": "https://static.lolesports.com/players/1717430231339_Manel.png",
-    "team": "RED Kalunga",
-    "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
-  },
-  {
-    "id": "108395451349202875",
-    "name": "Morttheus",
-    "role": "bottom",
-    "image": "https://static.lolesports.com/players/1785142373432_RED_Morttheus-1copy.png",
+    "id": "107559338252333149",
+    "name": "Fuuu",
+    "role": "mid",
+    "image": "https://static.lolesports.com/players/1785142378404_RED_Fuuu-1copy.png",
     "team": "RED Kalunga",
     "teamLogo": "https://static.lolesports.com/teams/1631820575924_red-2021-worlds.png"
   },
@@ -272,6 +272,22 @@
     "teamLogo": "https://static.lolesports.com/teams/1674657011011_pain_logo_white.png"
   },
   {
+    "id": "102825747663199158",
+    "name": "cody",
+    "role": "mid",
+    "image": "https://static.lolesports.com/players/1785139531116_FX_Cody-1copy.png",
+    "team": "Fluxo W7M",
+    "teamLogo": "https://static.lolesports.com/teams/1766161431111_LogoColorida.png"
+  },
+  {
+    "id": "109519064896337328",
+    "name": "Momochi",
+    "role": "support",
+    "image": "https://static.lolesports.com/players/1785139537171_FX_Momochi-1copy.png",
+    "team": "Fluxo W7M",
+    "teamLogo": "https://static.lolesports.com/teams/1766161431111_LogoColorida.png"
+  },
+  {
     "id": "105501794903516897",
     "name": "Peach",
     "role": "jungle",
@@ -292,22 +308,6 @@
     "name": "BAO",
     "role": "bottom",
     "image": "https://static.lolesports.com/players/1785139523706_FX_Bao-1copy.png",
-    "team": "Fluxo W7M",
-    "teamLogo": "https://static.lolesports.com/teams/1766161431111_LogoColorida.png"
-  },
-  {
-    "id": "102825747663199158",
-    "name": "cody",
-    "role": "mid",
-    "image": "https://static.lolesports.com/players/1785139531116_FX_Cody-1copy.png",
-    "team": "Fluxo W7M",
-    "teamLogo": "https://static.lolesports.com/teams/1766161431111_LogoColorida.png"
-  },
-  {
-    "id": "109519064896337328",
-    "name": "Momochi",
-    "role": "support",
-    "image": "https://static.lolesports.com/players/1785139537171_FX_Momochi-1copy.png",
     "team": "Fluxo W7M",
     "teamLogo": "https://static.lolesports.com/teams/1766161431111_LogoColorida.png"
   },
