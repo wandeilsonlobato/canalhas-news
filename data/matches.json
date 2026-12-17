@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "game": "lol",
+    "league": "CBLOL - Semana 1",
+    "date": "2027-01-23T20:00:00Z",
+    "opponent": "Keyd Stars",
+    "logo": "https://static.lolesports.com/teams/1796663881885_elmo-keyd1.png"
+  },
+  {
+    "game": "lol",
+    "league": "CBLOL - Semana 1",
+    "date": "2027-01-24T18:00:00Z",
+    "opponent": "LOUD",
+    "logo": "https://static.lolesports.com/teams/Logo-LOUD-Esports_Original.png"
+  },
+  {
+    "game": "lol",
+    "league": "CBLOL - Semana 2",
+    "date": "2027-01-30T17:00:00Z",
+    "opponent": "FURIA",
+    "logo": "https://static.lolesports.com/teams/FURIA---black.png"
+  },
+  {
+    "game": "lol",
+    "league": "CBLOL - Semana 2",
+    "date": "2027-01-30T19:00:00Z",
+    "opponent": "LOS",
+    "logo": "https://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png"
+  },
+  {
+    "game": "lol",
+    "league": "CBLOL - Semana 2",
+    "date": "2027-01-31T16:00:00Z",
+    "opponent": "KaBuM! Eports",
+    "logo": "https://static.lolesports.com/teams/1774199720854_kbm_c_w.png"
+  },
+  {
+    "game": "lol",
+    "league": "CBLOL - Semana 3",
+    "date": "2027-02-06T18:00:00Z",
+    "opponent": "paiN Gaming",
+    "logo": "https://static.lolesports.com/teams/1674657011011_pain_logo_white.png"
+  },
+  {
+    "game": "lol",
+    "league": "CBLOL - Semana 3",
+    "date": "2027-02-07T16:00:00Z",
+    "opponent": "Fluxo W7M",
+    "logo": "https://static.lolesports.com/teams/1766161431111_LogoColorida.png"
+  }
+]
